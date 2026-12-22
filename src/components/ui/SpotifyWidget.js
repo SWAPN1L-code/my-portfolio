@@ -14,6 +14,8 @@ export const SpotifyWidget = ({ className, isDarkMode }) => {
                     <img
                         src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=200&auto=format&fit=crop"
                         alt="Album Art"
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     {/* Play Overlay */}

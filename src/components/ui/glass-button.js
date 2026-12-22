@@ -39,7 +39,7 @@ export function GlassButton({
                     "hover:scale-105 active:scale-95 group",
                     darkMode
                         ? "bg-white/10 backdrop-blur-xl border border-white/20 shadow-lg text-white hover:bg-white/20"
-                        : "bg-blue-500/10 backdrop-blur-md border border-blue-500/20 shadow-md text-blue-600 hover:bg-blue-500/20",
+                        : "bg-gray-500/10 backdrop-blur-md border border-gray-500/20 shadow-md text-gray-700 hover:bg-gray-500/20",
                     animating && !darkMode && "animate-pulse",
                     className
                 )}
